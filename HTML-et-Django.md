@@ -2,13 +2,12 @@
 
 ### Les Boucles
 ```html
-
-
 {% for item in list %}
 
 {% endfor %}
 ```
 puis il faut injecter la list dans views.py de la sorte:
+
 ```py
 render(request, 'file.html', {"lise":list}) #avec "liste" ce qui sera injecter dans le l'HTML
 ```
@@ -16,6 +15,7 @@ render(request, 'file.html', {"lise":list}) #avec "liste" ce qui sera injecter d
 if, elif et else sont possible grâce a django
 tout fonctionne comme dans pyton
 Ex:
+
 ```html
 {% if value == "1" %}
 <-- Action en HTML -->
