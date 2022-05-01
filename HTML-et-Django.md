@@ -1,6 +1,6 @@
 ## Python en HTML:
 
-### Les Boucles:
+### Les Boucles
 ```html
 
 
@@ -14,9 +14,9 @@ render(request, 'show_avm_id.html', {"lise":list}) #avec "liste" ce qui sera inj
 ```
 
 
-## Pour crée la base du squelette:
+## Pour crée la base du squelette
 
-Cree un fichier HTML standart :
+Cree un fichier HTML standart
 
 puis ajouter: 
 ```html
@@ -30,7 +30,7 @@ et enfin ajouter:
 ```
 
 
-## Pour ajouter du contenu au squelette:
+## Pour ajouter du contenu au squelette
 ```html
 {% extends "base_generic.html" %} <-- Avec base_generic.html la base du squelette -->
 
