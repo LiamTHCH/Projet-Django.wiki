@@ -1,3 +1,19 @@
+## Python en HTML:
+
+### Les Boucles:
+```html
+
+
+{% for item in list %}
+
+{% endfor %}
+```
+puis il faut injecter la list dans views.py de la sorte:
+```py
+render(request, 'show_avm_id.html', {"lise":list}) #avec "liste" ce qui sera injecter dans le l'HTML
+```
+
+
 ## Pour crée la base du squelette:
 
 Cree un fichier HTML standart :
