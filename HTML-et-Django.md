@@ -30,15 +30,15 @@ Vous pouvez modifier l’affichage des variables en utilisant des filtres
 
 Par example on peut mettre valeur par default:
 
-´´´html
+```html
 {{ value|default:"nothing" }}
-´´´
+```
 
 Ou alors avoir la longueur d'une liste
 
-´´´html
+```html
 {{ value|length }}
-´´´
+```
 
 
 
