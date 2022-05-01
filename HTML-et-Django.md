@@ -10,7 +10,7 @@
 ```
 puis il faut injecter la list dans views.py de la sorte:
 ```py
-render(request, 'show_avm_id.html', {"lise":list}) #avec "liste" ce qui sera injecter dans le l'HTML
+render(request, 'file.html', {"lise":list}) #avec "liste" ce qui sera injecter dans le l'HTML
 ```
 ### if, elif et else
 if, elif et else sont possible grâce a django
