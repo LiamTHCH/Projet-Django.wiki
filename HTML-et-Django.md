@@ -18,11 +18,11 @@ tout fonctionne comme dans pyton
 Ex:
 ```html
 {% if value == "1" %}
-    
+<-- Action en HTML -->
 {% elif value == "2" %}
-
+<-- Action en HTML -->
 {% else %}
-
+<-- Action en HTML -->
 {% endif %}
 ```
 ### Filtres
