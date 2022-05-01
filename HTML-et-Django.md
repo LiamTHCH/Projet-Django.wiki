@@ -1,4 +1,4 @@
-## Python en HTML:
+## Python en HTML
 
 ### Les Boucles
 ```html
@@ -12,6 +12,33 @@ puis il faut injecter la list dans views.py de la sorte:
 ```py
 render(request, 'show_avm_id.html', {"lise":list}) #avec "liste" ce qui sera injecter dans le l'HTML
 ```
+### if, elif et else
+if, elif et else sont possible grâce a django
+tout fonctionne comme dans pyton
+Ex:
+```html
+{% if value == "1" %}
+    
+{% elif value == "2" %}
+
+{% else %}
+
+{% endif %}
+```
+### Filtres
+Vous pouvez modifier l’affichage des variables en utilisant des filtres
+
+Par example on peut mettre valeur par default:
+´´´html
+{{ value|default:"nothing" }}
+´´´
+
+Ou alors avoir la longueur d'une liste
+
+´´´html
+{{ value|length }}
+´´´
+
 
 
 ## Pour crée la base du squelette
