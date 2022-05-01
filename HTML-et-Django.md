@@ -29,6 +29,7 @@ Ex:
 Vous pouvez modifier l’affichage des variables en utilisant des filtres
 
 Par example on peut mettre valeur par default:
+
 ´´´html
 {{ value|default:"nothing" }}
 ´´´
