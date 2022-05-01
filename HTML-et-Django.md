@@ -19,17 +19,19 @@ render(request, 'show_avm_id.html', {"lise":list}) #avec "liste" ce qui sera inj
 Cree un fichier HTML standart :
 
 puis ajouter: 
+```html
 <title>{% block title %}BDD{% endblock %} </title> <-- Pour le Titre -->
-
+```
 et enfin ajouter:
-
+```html
 {% block content %}
 <-- La ou le contenu sera ajouter -->
 {% endblock %}
-
+```
 
 
 ## Pour ajouter du contenu au squelette:
+```html
 {% extends "base_generic.html" %} <-- Avec base_generic.html la base du squelette -->
 
 {% block title %}TITRE {% endblock %} <-- Pour changer le Titre -->
@@ -39,3 +41,4 @@ et enfin ajouter:
 <-- Contenu a ajouter au squelette -->
 
 {% endblock %}
+```
